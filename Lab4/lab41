@@ -1,0 +1,8 @@
+f = -y + 2*cos(x)
+x0 = 0
+x1 = 1
+y0 = 1
+z0 = 0
+h = 0.1
+exact_y = x*sin(x) + cos(x)
+exact_z = sin(x) + x*cos(x) - sin(x)

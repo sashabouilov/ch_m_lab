@@ -1,0 +1,15 @@
+a = x
+b = 2
+c = -x
+f = 0
+x0 = 1
+x1 = 2
+A1 = 1
+B1 = 0
+C1 = e**-1
+A2 = 1
+B2 = 0
+C2 = 0.5*e**-2
+h = 0.05
+exact_y = exp(x)/x
+exact_dy = exp(x)/x - exp(x)/x**2
